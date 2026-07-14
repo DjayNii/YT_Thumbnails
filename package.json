@@ -1,0 +1,23 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Nithin's Portfolio Website",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DjayNii/YT_Thumbnails.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DjayNii/YT_Thumbnails/issues"
+  },
+  "homepage": "https://github.com/DjayNii/YT_Thumbnails#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
